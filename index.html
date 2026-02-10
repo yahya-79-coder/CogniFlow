@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CogniFlow — Universal Study OS</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <p class="badge">Year 7 → Year 13</p>
+      <h1>CogniFlow: Universal Study OS</h1>
+      <p>
+        Build knowledge, memory, thinking, and discipline in one system that grows with the
+        student.
+      </p>
+    </header>
+
+    <main>
+      <section class="panel controls">
+        <h2>Adaptive AI Tutor</h2>
+        <label for="year">Current year group</label>
+        <select id="year">
+          <option value="7">Year 7</option>
+          <option value="8">Year 8</option>
+          <option value="9">Year 9</option>
+          <option value="10">Year 10</option>
+          <option value="11">Year 11</option>
+          <option value="12">Year 12</option>
+          <option value="13">Year 13</option>
+        </select>
+        <p id="coachStyle" class="insight"></p>
+      </section>
+
+      <section class="grid">
+        <article class="panel">
+          <h3>6-Pillar Engine</h3>
+          <ul>
+            <li>Knowledge Engine</li>
+            <li>Memory & Recall System</li>
+            <li>Thinking & Intelligence Builder</li>
+            <li>Discipline & Habit Engine</li>
+            <li>Adaptive AI Tutor</li>
+            <li>Life-After-School Expansion</li>
+          </ul>
+        </article>
+
+        <article class="panel">
+          <h3>Grade Trajectory</h3>
+          <label for="consistency">Daily consistency (0-100)</label>
+          <input id="consistency" type="range" min="0" max="100" value="60" />
+          <p id="trajectory" class="insight"></p>
+        </article>
+
+        <article class="panel">
+          <h3>Memory Alerts</h3>
+          <p class="muted">Weak topics and forgetting window:</p>
+          <ul id="memoryAlerts"></ul>
+        </article>
+      </section>
+
+      <section class="panel">
+        <h2>“If exam was tomorrow” mode</h2>
+        <button id="examModeBtn" type="button">Activate Exam Mode</button>
+        <ol id="examPlan"></ol>
+      </section>
+    </main>
+
+    <footer>
+      <small>Education is a system, not a subject.</small>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
